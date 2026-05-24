@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Privacy Policy - Playopedia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+            background: #0f0f0f;
+            color: #ffffff;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+        h1, h2 {
+            color: #00ffcc;
+        }
+        a {
+            color: #00ffcc;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <h1>Privacy Policy for Playopedia</h1>
+
+    <p>Last updated: May 2026</p>
+
+    <h2>Information We Collect</h2>
+    <p>Playopedia does not collect personal information such as name, email, or phone number.</p>
+
+    <h2>How We Use Information</h2>
+    <p>We may use non-personal data such as app usage analytics to improve performance and user experience.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>Playopedia may use third-party APIs to display movies, series, and related content. These services may have their own privacy policies.</p>
+
+    <h2>Data Protection</h2>
+    <p>We do not sell, trade, or share user data with third parties.</p>
+
+    <h2>Children’s Privacy</h2>
+    <p>Playopedia is safe for general audiences and does not knowingly collect data from children.</p>
+
+    <h2>Contact Us</h2>
+    <p>If you have any questions, contact us at: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+
+</div>
+</body>
+</html>
